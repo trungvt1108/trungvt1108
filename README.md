@@ -5,13 +5,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Vu%20Thanh%20Trung&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=00D9A5&center=true&vCenter=true&width=500&lines=Hello+World!;Information+Security+Student;Cybersecurity+Enthusiast;Welcome+to+my+GitHub!" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=00D9A5&center=true&vCenter=true&width=500&lines=Information+Security+Student;Application+Security;Security+Research+%26+Automation" alt="Typing animation" />
 
 <br/>
 
 **Information Security Student @ UEH**
 
-Cybersecurity · Web Security · Security Automation
+Application Security · Security Research · Security Automation
 
 <br/>
 
@@ -25,27 +25,29 @@ Cybersecurity · Web Security · Security Automation
 
 ## About Me
 
-Hi, I'm **Vu Thanh Trung**, a third-year Information Security student at the **University of Economics Ho Chi Minh City (UEH)**.
+Hi, I'm **Vu Thanh Trung**, a third-year Information Security student at the **University of Economics Ho Chi Minh City (UEH)**, Vietnam.
 
-I'm passionate about cybersecurity and software development, with a particular interest in web application security, vulnerability assessment, and security automation.
+I'm interested in understanding how software vulnerabilities occur, how security tools work, and how automation can support security analysis.
 
-I enjoy building practical projects, experimenting in cybersecurity labs, and continuously improving my technical skills.
+Outside university, I spend time practicing CTF challenges, exploring bug bounty programs, reviewing source code, and working on personal cybersecurity projects.
 
-- 🎓 Education: University of Economics Ho Chi Minh City
-- 🛡️ Major: Information Security
-- 🔐 Interests: Web Security, Penetration Testing & Cybersecurity
-- 💻 Currently exploring: Security Automation & Vulnerability Analysis
-- 🎯 Goal: Gain hands-on experience and grow as a cybersecurity professional
+- Education: University of Economics Ho Chi Minh City (UEH)
+- Major: Information Security
+- Based in: Ho Chi Minh City, Vietnam
+- Interests: Application Security, Malware Analysis and Security Research
+- Currently learning: DevSecOps and Secure Software Development
+- Career interests: Penetration Testing and Cybersecurity Engineering
 
-<!-- ================= BADGES ================= -->
+<!-- ================= AREAS OF INTEREST ================= -->
 
 ## Areas of Interest
 
 <p>
-  <img src="https://img.shields.io/badge/Cybersecurity-0D1117?style=flat-square&logo=hackthebox&logoColor=00D9A5" />
   <img src="https://img.shields.io/badge/Web%20Security-0D1117?style=flat-square&logo=owasp&logoColor=white" />
   <img src="https://img.shields.io/badge/Penetration%20Testing-0D1117?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Malware%20Analysis-0D1117?style=flat-square&logo=virustotal&logoColor=white" />
   <img src="https://img.shields.io/badge/Security%20Automation-0D1117?style=flat-square&logo=python&logoColor=3776AB" />
+  <img src="https://img.shields.io/badge/AI%20Security-0D1117?style=flat-square&logo=openai&logoColor=white" />
 </p>
 
 <!-- ================= TECH STACK ================= -->
@@ -58,45 +60,126 @@ I enjoy building practical projects, experimenting in cybersecurity labs, and co
   <img src="https://skillicons.dev/icons?i=python,cs,bash,js&theme=dark" alt="Programming languages" />
 </p>
 
-**Tools & Platforms**
+**Development Tools & Platforms**
 
 <p>
   <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,docker,visualstudio&theme=dark" alt="Tools and platforms" />
+</p>
+
+**Security Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-0D1117?style=flat-square" />
+  <img src="https://img.shields.io/badge/YARA--X-0D1117?style=flat-square" />
+  <img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-0D1117?style=flat-square&logo=ollama&logoColor=white" />
 </p>
 
 <!-- ================= FEATURED PROJECTS ================= -->
 
 ## Featured Projects
 
-### 01. Web Security Testing for Pentest
+### 01. [Malware GPT](https://github.com/trungvt1108/malware-gpt)
 
-**Full-stack web application for security testing and vulnerability research.**
+A local-first malware investigation workbench designed to support security analysis without relying on cloud services.
 
-- React, FastAPI and PostgreSQL architecture
-- Docker-based development environment
-- Web application security experimentation
+- Static file analysis and YARA-X rule matching.
+- Extraction and organization of indicators of compromise (IOCs).
+- Analysis of imported behavioral reports.
+- Local LLM integration for assisted analysis.
+- Web interface, CLI and structured security reports.
 
-[View Repository](https://github.com/trungvt1108/web-test-vulnerability-for-pentest)
+**Technologies:** Python, React, SQLite, YARA-X, Ollama.
 
-### 02. Personal Cyber Lab
+---
 
-**Personal laboratory environment for hands-on cybersecurity practice.**
+### 02. [MCP Injection Arena](https://github.com/trungvt1108/MCP-Injection-Arena)
 
-- Security monitoring and experimentation
-- Infrastructure and automation practice
-- Technical documentation and security labs
+A personal research project exploring security risks associated with AI systems and the Model Context Protocol (MCP).
 
-[View Repository](https://github.com/trungvt1108/Personal-cyber-lab)
+The project focuses on learning about prompt injection, trust boundaries and security considerations in AI-integrated environments.
 
-### 03. Automated Vulnerability Scanner
+**Language:** Python.
 
-**Project exploring automated vulnerability assessment.**
+---
 
-- Security scanning concepts
-- Python-based automation
-- Vulnerability detection and analysis
+### 03. [Personal Cyber Lab](https://github.com/trungvt1108/Personal-cyber-lab)
 
-[View Repository](https://github.com/trungvt1108/Automated-Vulnerability-Scanner)
+My personal laboratory for practicing cybersecurity concepts and experimenting with security tools.
+
+- Hands-on cybersecurity exercises.
+- Security monitoring and experimentation.
+- Infrastructure and automation practice.
+- Technical documentation and research notes.
+
+**Language:** Python.
+
+---
+
+### 04. [Web Security Testing for Pentest](https://github.com/trungvt1108/web-test-vulnerability-for-pentest)
+
+A full-stack web application built as a controlled environment for learning web application security.
+
+- Web application security experimentation.
+- HTTP request and response analysis.
+- Docker-based development environment.
+- Practice with common web security concepts.
+
+**Technologies:** React, FastAPI, PostgreSQL, Docker.
+
+---
+
+### 05. [Automated Vulnerability Scanner](https://github.com/trungvt1108/Automated-Vulnerability-Scanner)
+
+A learning project exploring automation in vulnerability assessment and security analysis.
+
+The project helps me understand how security checks can be organized and automated within authorized testing environments.
+
+**Language:** Python.
+
+---
+
+### 06. [AI Threat Detection](https://github.com/trungvt1108/ai-threat-detectionv1)
+
+An experimental project exploring the application of artificial intelligence to cybersecurity threat detection.
+
+Built as part of my personal learning in AI-assisted security analysis and threat detection.
+
+**Language:** Python.
+
+<!-- ================= SECURITY PRACTICE ================= -->
+
+## Security Research & Practice
+
+I practice cybersecurity through personal labs, CTF challenges, and authorized security research.
+
+**Learning platforms**
+
+- PortSwigger Web Security Academy
+- picoCTF
+
+**Bug bounty platforms explored**
+
+- HackerOne
+- Bugcrowd
+- YesWeHack
+- HackenProof
+
+My current focus is on web application security, source code review, understanding vulnerability root causes, and improving my technical reporting skills.
+
+All security testing is limited to authorized environments and applicable program scopes.
+
+<!-- ================= CURRENTLY LEARNING ================= -->
+
+## Currently Learning
+
+- Web application security and secure code review
+- Malware analysis and digital forensics
+- Security automation with Python
+- DevSecOps and CI/CD security
+- AI application security
 
 <!-- ================= GITHUB STATS ================= -->
 
@@ -132,11 +215,16 @@ I enjoy building practical projects, experimenting in cybersecurity labs, and co
 
 </div>
 
-<!-- ================= CONNECT ================= -->
+<!-- ================= CONTACT ================= -->
 
-## Connect With Me
+## Contact
+
+Feel free to reach out about cybersecurity projects, research, or career opportunities.
 
 <p>
+  <a href="mailto:thanhtrungsn2021@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
   <a href="https://github.com/trungvt1108">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
