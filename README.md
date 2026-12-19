@@ -11,7 +11,7 @@
 
 **Information Security Student @ UEH**
 
-Application Security · Security Research · Security Automation
+Application Security · Security Research · Security Automation 
 
 <br/>
 
